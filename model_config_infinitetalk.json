@@ -1,0 +1,38 @@
+{
+  "checkpoints": [
+  ],
+  "vae": [
+    "https://huggingface.co/Kijai/WanVideo_comfy/resolve/9b2c559161f2a37cb2f68918cc51adaec2948727/Wan2_1_VAE_bf16.safetensors"
+  ],
+  "unet": [
+  ],
+  "diffusion_models": [
+    "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/InfiniteTalk/Wan2_1-InfiniTetalk-Single_fp16.safetensors",
+    "https://huggingface.co/852wa/ani_wan2.1/resolve/main/aniWan2114BFp8E4m3fn_i2v480pNew.safetensors",
+  ],
+  "text_encoders": [
+    "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/umt5-xxl-enc-bf16.safetensors"
+  ],
+  "loras": [
+    "https://huggingface.co/Kijai/WanVideo_comfy/resolve/6654d68213b74e05ca1b89c05d2f1b3f10670a79/LoRAs/rCM/Wan_2_1_T2V_14B_rCM_lora_average_rank_83_bf16.safetensors"
+    "https://huggingface.co/lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v/resolve/main/loras/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors"
+  ],
+  "upscale_models": [
+    "https://huggingface.co/lokCX/4x-Ultrasharp/resolve/main/4x-UltraSharp.pth"
+  ],
+  "controlnet": [
+  ],
+  "clip_vision": [
+    "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/clip_vision/clip_vision_h.safetensors"
+  ],
+  "ipadapter": [
+  ],
+  "style_models": [
+  ],
+  "audio_encoders": [
+    "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/audio_encoders/wav2vec2_large_english_fp16.safetensors"
+  ],
+  "clip": []
+} 
+    
+  
